@@ -110,3 +110,12 @@ If you'd like, I can also:
 ```
 curl http://localhost:3000/start-workflow
 ```
+
+## Screenshots
+
+- Terminal
+  ![Terminal](./docs/assets/terminal.png)
+- List workflows
+  ![List workflows](./docs/assets/workflows.png)
+- Example workflow
+  ![Example workflow](./docs/assets/example-workflow.png)
